@@ -26,7 +26,7 @@ Based in **Riyadh, Saudi Arabia**, I specialize in designing, deploying, and tro
 3. **[Python-NetOps-Asset-Automation](https://github.com/nasserkalwhaibi/Python-NetOps-Asset-Automation)**  
    *Automated Python CLI & Excel reconciliation pipeline for auditing multi-branch IT/network hardware inventories and detecting configuration/record discrepancies.*
 
-4. **[Kestrel-Context-Aware-NIDS](https://github.com/nasserkalwhaibi/Kestrel-Context-Aware-NIDS)**  
+4. **[Kestrel-Context-Aware-NIDS](https://github.com/nasserkalwhaibi/Kestrel-IDS)**  
    *B.Sc. Graduation Project: Time-and-location-aware network anomaly detection engine combining behavioral profiling with a hybrid ML ensemble (Random Forest, Isolation Forest, Autoencoder).*
 
 ---
